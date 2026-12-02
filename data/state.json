@@ -45,6 +45,21 @@
    "source": "Ramp",
    "why": "for class of 2027"
   },
+  "gh:airbnb:8360382": {
+   "ok": false,
+   "source": "Airbnb",
+   "why": "not in NYC / Boston"
+  },
+  "gh:airbnb:8431495": {
+   "ok": false,
+   "source": "Airbnb",
+   "why": "not in NYC / Boston"
+  },
+  "gh:airbnb:8431597": {
+   "ok": false,
+   "source": "Airbnb",
+   "why": "not in NYC / Boston"
+  },
   "gh:braze:8301086": {
    "ok": true,
    "source": "Braze",
@@ -225,6 +240,56 @@
    "source": "Robinhood",
    "why": "summer 2027, no sign sophomores can apply"
   },
+  "gh:robinhood:8406644": {
+   "ok": false,
+   "source": "Robinhood",
+   "why": "for class of 2027/2028"
+  },
+  "gh:robinhood:8412429": {
+   "ok": false,
+   "source": "Robinhood",
+   "why": "summer 2027, no sign sophomores can apply"
+  },
+  "gh:robinhood:8417835": {
+   "ok": false,
+   "source": "Robinhood",
+   "why": "summer 2027, no sign sophomores can apply"
+  },
+  "gh:robinhood:8417892": {
+   "ok": false,
+   "source": "Robinhood",
+   "why": "summer 2027, no sign sophomores can apply"
+  },
+  "gh:robinhood:8421058": {
+   "ok": false,
+   "source": "Robinhood",
+   "why": "summer 2027, no sign sophomores can apply"
+  },
+  "gh:robinhood:8421830": {
+   "ok": false,
+   "source": "Robinhood",
+   "why": "for class of 2027/2028"
+  },
+  "gh:robinhood:8421891": {
+   "ok": false,
+   "source": "Robinhood",
+   "why": "for class of 2027/2028"
+  },
+  "gh:robinhood:8422091": {
+   "ok": false,
+   "source": "Robinhood",
+   "why": "summer 2027, no sign sophomores can apply"
+  },
+  "gh:robinhood:8430220": {
+   "ok": false,
+   "source": "Robinhood",
+   "why": "for class of 2027"
+  },
+  "gh:robinhood:8430292": {
+   "ok": false,
+   "source": "Robinhood",
+   "why": "for class of 2027/2028"
+  },
   "gh:seatgeek:8227553": {
    "ok": false,
    "source": "SeatGeek",
@@ -254,11 +319,6 @@
    "ok": true,
    "source": "P&G",
    "why": "open to class of 2029"
-  },
-  "sr:NBCUniversal3:744000160636835": {
-   "ok": false,
-   "source": "NBCUniversal",
-   "why": "for class of 2027"
   },
   "sr:NBCUniversal3:744000160646119": {
    "ok": false,
@@ -350,11 +410,6 @@
    "source": "NBCUniversal",
    "why": "for class of 2027"
   },
-  "sr:NBCUniversal3:744000160689930": {
-   "ok": false,
-   "source": "NBCUniversal",
-   "why": "for class of 2027"
-  },
   "sr:NBCUniversal3:744000160694609": {
    "ok": false,
    "source": "NBCUniversal",
@@ -400,6 +455,11 @@
    "source": "NBCUniversal",
    "why": "for class of 2027"
   },
+  "sr:NBCUniversal3:744000164631069": {
+   "ok": true,
+   "source": "NBCUniversal",
+   "why": "no class year listed; check eligibility"
+  },
   "tal:L.E.K. Consulting:4140": {
    "ok": false,
    "source": "L.E.K. Consulting",
@@ -416,6 +476,11 @@
    "why": "summer 2027, no sign sophomores can apply"
   },
   "tal:L.E.K. Consulting:4183": {
+   "ok": false,
+   "source": "L.E.K. Consulting",
+   "why": "summer 2027, no sign sophomores can apply"
+  },
+  "tal:L.E.K. Consulting:4185": {
    "ok": false,
    "source": "L.E.K. Consulting",
    "why": "summer 2027, no sign sophomores can apply"
@@ -1766,6 +1831,19 @@
    "title": "Engineering Internship, Summer 2027",
    "url": "https://www.pgcareers.com/global/en/job/R000157841"
   },
+  "sr:NBCUniversal3:744000164631069": {
+   "closed": null,
+   "firm": "NBCUniversal",
+   "fit": "no class year listed; check eligibility",
+   "found": "2026-12-02T04:18:37+00:00",
+   "location": "New York, NEW YORK, United States",
+   "open": true,
+   "posted": "2026-12-01",
+   "priority": "low",
+   "source": "NBCUniversal",
+   "title": "Coordinator, Internship Program Experience",
+   "url": "https://jobs.smartrecruiters.com/NBCUniversal3/744000164631069"
+  },
   "wd:jj:R-102873": {
    "closed": "2026-11-10T09:39:39+00:00",
    "firm": "Johnson & Johnson",
@@ -1915,7 +1993,7 @@
   "Accenture": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 46,
+   "failures": 47,
    "seeded": true
   },
   "Adobe": {
@@ -1981,7 +2059,7 @@
   "Booz Allen": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 45,
+   "failures": 46,
    "seeded": true
   },
   "Boston Beer": {
@@ -2029,7 +2107,7 @@
   "Cornerstone Research": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 37,
+   "failures": 38,
    "seeded": true
   },
   "Datadog": {
@@ -2041,13 +2119,13 @@
   "Dentsu": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 40,
+   "failures": 41,
    "seeded": true
   },
   "DraftKings": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 38,
+   "failures": 39,
    "seeded": true
   },
   "Duolingo": {
@@ -2065,7 +2143,7 @@
   "Gartner": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 45,
+   "failures": 46,
    "seeded": true
   },
   "Glossier": {
@@ -2083,7 +2161,7 @@
   "Guidehouse": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 45,
+   "failures": 46,
    "seeded": true
   },
   "Hasbro": {
@@ -2107,13 +2185,13 @@
   "Huron": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 45,
+   "failures": 46,
    "seeded": true
   },
   "Johnson & Johnson": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 45,
+   "failures": 46,
    "seeded": true
   },
   "Klaviyo": {
@@ -2185,7 +2263,7 @@
   "Pfizer": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 37,
+   "failures": 38,
    "seeded": true
   },
   "Pinterest": {
@@ -2203,7 +2281,7 @@
   "Protiviti": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 45,
+   "failures": 46,
    "seeded": true
   },
   "Putnam / Inizio": {
@@ -2215,7 +2293,7 @@
   "PwC": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 45,
+   "failures": 46,
    "seeded": true
   },
   "R/GA": {
@@ -2245,7 +2323,7 @@
   "Salesforce": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 46,
+   "failures": 47,
    "seeded": true
   },
   "SeatGeek": {
@@ -2299,7 +2377,7 @@
   "Tapestry (Coach / Kate Spade)": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 39,
+   "failures": 40,
    "seeded": true
   },
   "The New York Times": {
@@ -2323,7 +2401,7 @@
   "Trinity Life Sciences": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 38,
+   "failures": 39,
    "seeded": true
   },
   "Twilio": {
@@ -2335,13 +2413,13 @@
   "Unilever": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 45,
+   "failures": 46,
    "seeded": true
   },
   "Universal Music Group": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 39,
+   "failures": 40,
    "seeded": true
   },
   "VaynerMedia": {
@@ -2365,7 +2443,7 @@
   "Workday": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 45,
+   "failures": 46,
    "seeded": true
   },
   "Yext": {
@@ -2389,7 +2467,7 @@
  },
  "week": {
   "high": 0,
-  "low": 0,
+  "low": 1,
   "medium": 0
  }
 }
