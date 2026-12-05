@@ -305,140 +305,10 @@
    "source": "P&G",
    "why": "open to class of 2029"
   },
-  "sr:NBCUniversal3:744000160646119": {
-   "ok": false,
-   "source": "NBCUniversal",
-   "why": "for class of 2027"
-  },
-  "sr:NBCUniversal3:744000160649909": {
-   "ok": false,
-   "source": "NBCUniversal",
-   "why": "for class of 2027"
-  },
-  "sr:NBCUniversal3:744000160650767": {
-   "ok": false,
-   "source": "NBCUniversal",
-   "why": "for class of 2027"
-  },
-  "sr:NBCUniversal3:744000160652809": {
-   "ok": false,
-   "source": "NBCUniversal",
-   "why": "for class of 2027"
-  },
-  "sr:NBCUniversal3:744000160654878": {
-   "ok": false,
-   "source": "NBCUniversal",
-   "why": "for class of 2027"
-  },
-  "sr:NBCUniversal3:744000160655850": {
-   "ok": false,
-   "source": "NBCUniversal",
-   "why": "for class of 2027"
-  },
-  "sr:NBCUniversal3:744000160658984": {
-   "ok": false,
-   "source": "NBCUniversal",
-   "why": "for class of 2027"
-  },
-  "sr:NBCUniversal3:744000160659354": {
-   "ok": false,
-   "source": "NBCUniversal",
-   "why": "for class of 2027"
-  },
-  "sr:NBCUniversal3:744000160659459": {
-   "ok": false,
-   "source": "NBCUniversal",
-   "why": "for class of 2027"
-  },
-  "sr:NBCUniversal3:744000160660975": {
-   "ok": false,
-   "source": "NBCUniversal",
-   "why": "for class of 2027"
-  },
-  "sr:NBCUniversal3:744000160661249": {
-   "ok": false,
-   "source": "NBCUniversal",
-   "why": "for class of 2027"
-  },
-  "sr:NBCUniversal3:744000160663160": {
-   "ok": false,
-   "source": "NBCUniversal",
-   "why": "for class of 2027"
-  },
-  "sr:NBCUniversal3:744000160664279": {
-   "ok": false,
-   "source": "NBCUniversal",
-   "why": "for class of 2027"
-  },
-  "sr:NBCUniversal3:744000160677969": {
-   "ok": false,
-   "source": "NBCUniversal",
-   "why": "for class of 2027"
-  },
-  "sr:NBCUniversal3:744000160680389": {
-   "ok": false,
-   "source": "NBCUniversal",
-   "why": "for class of 2027"
-  },
-  "sr:NBCUniversal3:744000160681069": {
-   "ok": false,
-   "source": "NBCUniversal",
-   "why": "for class of 2027"
-  },
-  "sr:NBCUniversal3:744000160686479": {
-   "ok": false,
-   "source": "NBCUniversal",
-   "why": "for class of 2027"
-  },
-  "sr:NBCUniversal3:744000160694609": {
-   "ok": false,
-   "source": "NBCUniversal",
-   "why": "for class of 2027"
-  },
-  "sr:NBCUniversal3:744000161096049": {
-   "ok": false,
-   "source": "NBCUniversal",
-   "why": "for class of 2027"
-  },
-  "sr:NBCUniversal3:744000161521750": {
-   "ok": false,
-   "source": "NBCUniversal",
-   "why": "for class of 2027"
-  },
-  "sr:NBCUniversal3:744000161878709": {
-   "ok": false,
-   "source": "NBCUniversal",
-   "why": "for class of 2027"
-  },
-  "sr:NBCUniversal3:744000161897114": {
-   "ok": false,
-   "source": "NBCUniversal",
-   "why": "for class of 2027"
-  },
-  "sr:NBCUniversal3:744000162090202": {
-   "ok": false,
-   "source": "NBCUniversal",
-   "why": "for class of 2027"
-  },
-  "sr:NBCUniversal3:744000162090679": {
-   "ok": false,
-   "source": "NBCUniversal",
-   "why": "for class of 2027"
-  },
-  "sr:NBCUniversal3:744000162337339": {
-   "ok": false,
-   "source": "NBCUniversal",
-   "why": "for class of 2027"
-  },
   "sr:NBCUniversal3:744000164631069": {
    "ok": true,
    "source": "NBCUniversal",
    "why": "no class year listed; check eligibility"
-  },
-  "sr:NBCUniversal3:744000165333220": {
-   "ok": false,
-   "source": "NBCUniversal",
-   "why": "for class of 2027"
   },
   "tal:L.E.K. Consulting:4140": {
    "ok": false,
@@ -1973,7 +1843,7 @@
   "Accenture": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 52,
+   "failures": 53,
    "seeded": true
   },
   "Adobe": {
@@ -2039,7 +1909,7 @@
   "Booz Allen": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 51,
+   "failures": 52,
    "seeded": true
   },
   "Boston Beer": {
@@ -2087,7 +1957,7 @@
   "Cornerstone Research": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 43,
+   "failures": 44,
    "seeded": true
   },
   "Datadog": {
@@ -2099,13 +1969,13 @@
   "Dentsu": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 46,
+   "failures": 47,
    "seeded": true
   },
   "DraftKings": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 44,
+   "failures": 45,
    "seeded": true
   },
   "Duolingo": {
@@ -2123,7 +1993,7 @@
   "Gartner": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 51,
+   "failures": 52,
    "seeded": true
   },
   "Glossier": {
@@ -2141,7 +2011,7 @@
   "Guidehouse": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 51,
+   "failures": 52,
    "seeded": true
   },
   "Hasbro": {
@@ -2165,13 +2035,13 @@
   "Huron": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 51,
+   "failures": 52,
    "seeded": true
   },
   "Johnson & Johnson": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 51,
+   "failures": 52,
    "seeded": true
   },
   "Klaviyo": {
@@ -2243,7 +2113,7 @@
   "Pfizer": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 43,
+   "failures": 44,
    "seeded": true
   },
   "Pinterest": {
@@ -2261,7 +2131,7 @@
   "Protiviti": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 51,
+   "failures": 52,
    "seeded": true
   },
   "Putnam / Inizio": {
@@ -2273,7 +2143,7 @@
   "PwC": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 51,
+   "failures": 52,
    "seeded": true
   },
   "R/GA": {
@@ -2303,7 +2173,7 @@
   "Salesforce": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 52,
+   "failures": 53,
    "seeded": true
   },
   "SeatGeek": {
@@ -2357,7 +2227,7 @@
   "Tapestry (Coach / Kate Spade)": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 45,
+   "failures": 46,
    "seeded": true
   },
   "The New York Times": {
@@ -2381,7 +2251,7 @@
   "Trinity Life Sciences": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 44,
+   "failures": 45,
    "seeded": true
   },
   "Twilio": {
@@ -2393,13 +2263,13 @@
   "Unilever": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 51,
+   "failures": 52,
    "seeded": true
   },
   "Universal Music Group": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 45,
+   "failures": 46,
    "seeded": true
   },
   "VaynerMedia": {
@@ -2423,7 +2293,7 @@
   "Workday": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 51,
+   "failures": 52,
    "seeded": true
   },
   "Yext": {
