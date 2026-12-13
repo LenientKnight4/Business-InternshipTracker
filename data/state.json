@@ -1856,7 +1856,7 @@
   "Accenture": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 69,
+   "failures": 70,
    "seeded": true
   },
   "Adobe": {
@@ -1922,13 +1922,13 @@
   "Booz Allen": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 68,
+   "failures": 69,
    "seeded": true
   },
   "Boston Beer": {
    "alerted": false,
-   "error": "HTTPError: HTTP 503",
-   "failures": 1,
+   "error": "",
+   "failures": 0,
    "seeded": true
   },
   "Braze": {
@@ -1970,7 +1970,7 @@
   "Cornerstone Research": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 60,
+   "failures": 61,
    "seeded": true
   },
   "Datadog": {
@@ -1982,13 +1982,13 @@
   "Dentsu": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 63,
+   "failures": 64,
    "seeded": true
   },
   "DraftKings": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 61,
+   "failures": 62,
    "seeded": true
   },
   "Duolingo": {
@@ -2006,7 +2006,7 @@
   "Gartner": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 68,
+   "failures": 69,
    "seeded": true
   },
   "Glossier": {
@@ -2024,7 +2024,7 @@
   "Guidehouse": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 68,
+   "failures": 69,
    "seeded": true
   },
   "Hasbro": {
@@ -2048,13 +2048,13 @@
   "Huron": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 68,
+   "failures": 69,
    "seeded": true
   },
   "Johnson & Johnson": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 68,
+   "failures": 69,
    "seeded": true
   },
   "Klaviyo": {
@@ -2126,7 +2126,7 @@
   "Pfizer": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 60,
+   "failures": 61,
    "seeded": true
   },
   "Pinterest": {
@@ -2144,7 +2144,7 @@
   "Protiviti": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 68,
+   "failures": 69,
    "seeded": true
   },
   "Putnam / Inizio": {
@@ -2156,7 +2156,7 @@
   "PwC": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 68,
+   "failures": 69,
    "seeded": true
   },
   "R/GA": {
@@ -2186,7 +2186,7 @@
   "Salesforce": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 69,
+   "failures": 70,
    "seeded": true
   },
   "SeatGeek": {
@@ -2240,7 +2240,7 @@
   "Tapestry (Coach / Kate Spade)": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 62,
+   "failures": 63,
    "seeded": true
   },
   "The New York Times": {
@@ -2264,7 +2264,7 @@
   "Trinity Life Sciences": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 61,
+   "failures": 62,
    "seeded": true
   },
   "Twilio": {
@@ -2276,13 +2276,13 @@
   "Unilever": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 68,
+   "failures": 69,
    "seeded": true
   },
   "Universal Music Group": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 62,
+   "failures": 63,
    "seeded": true
   },
   "VaynerMedia": {
@@ -2306,7 +2306,7 @@
   "Workday": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 68,
+   "failures": 69,
    "seeded": true
   },
   "Yext": {
