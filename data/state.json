@@ -1829,7 +1829,7 @@
   "Accenture": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 80,
+   "failures": 81,
    "seeded": true
   },
   "Adobe": {
@@ -1857,9 +1857,9 @@
    "seeded": true
   },
   "Analysis Group": {
-   "alerted": false,
+   "alerted": true,
    "error": "HTTPError: HTTP 504",
-   "failures": 2,
+   "failures": 3,
    "seeded": true
   },
   "Asana": {
@@ -1895,7 +1895,7 @@
   "Booz Allen": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 79,
+   "failures": 80,
    "seeded": true
   },
   "Boston Beer": {
@@ -1943,7 +1943,7 @@
   "Cornerstone Research": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 71,
+   "failures": 72,
    "seeded": true
   },
   "Datadog": {
@@ -1955,13 +1955,13 @@
   "Dentsu": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 74,
+   "failures": 75,
    "seeded": true
   },
   "DraftKings": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 72,
+   "failures": 73,
    "seeded": true
   },
   "Duolingo": {
@@ -1979,7 +1979,7 @@
   "Gartner": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 79,
+   "failures": 80,
    "seeded": true
   },
   "Glossier": {
@@ -1997,7 +1997,7 @@
   "Guidehouse": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 79,
+   "failures": 80,
    "seeded": true
   },
   "Hasbro": {
@@ -2021,13 +2021,13 @@
   "Huron": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 79,
+   "failures": 80,
    "seeded": true
   },
   "Johnson & Johnson": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 79,
+   "failures": 80,
    "seeded": true
   },
   "Klaviyo": {
@@ -2099,7 +2099,7 @@
   "Pfizer": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 71,
+   "failures": 72,
    "seeded": true
   },
   "Pinterest": {
@@ -2117,7 +2117,7 @@
   "Protiviti": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 79,
+   "failures": 80,
    "seeded": true
   },
   "Putnam / Inizio": {
@@ -2129,7 +2129,7 @@
   "PwC": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 79,
+   "failures": 80,
    "seeded": true
   },
   "R/GA": {
@@ -2159,7 +2159,7 @@
   "Salesforce": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 80,
+   "failures": 81,
    "seeded": true
   },
   "SeatGeek": {
@@ -2213,7 +2213,7 @@
   "Tapestry (Coach / Kate Spade)": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 73,
+   "failures": 74,
    "seeded": true
   },
   "The New York Times": {
@@ -2237,7 +2237,7 @@
   "Trinity Life Sciences": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 72,
+   "failures": 73,
    "seeded": true
   },
   "Twilio": {
@@ -2249,13 +2249,13 @@
   "Unilever": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 79,
+   "failures": 80,
    "seeded": true
   },
   "Universal Music Group": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 73,
+   "failures": 74,
    "seeded": true
   },
   "VaynerMedia": {
@@ -2279,7 +2279,7 @@
   "Workday": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 79,
+   "failures": 80,
    "seeded": true
   },
   "Yext": {
