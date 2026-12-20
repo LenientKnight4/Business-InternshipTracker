@@ -1,6 +1,6 @@
 # Business internship tracker (marketing / sales / consulting / BD)
 
-_Updated 2026-12-20 02:19 UTC · watching 79 sources · ⚠️ 19 failing: Accenture, PwC, Booz Allen, Guidehouse, Huron, Protiviti, Cornerstone Research, Analysis Group, Trinity Life Sciences, Gartner, Dentsu, Johnson & Johnson, Pfizer, Unilever, Tapestry (Coach / Kate Spade), Universal Music Group, Salesforce, Workday, DraftKings_
+_Updated 2026-12-20 08:42 UTC · watching 79 sources · ⚠️ 18 failing: Accenture, PwC, Booz Allen, Guidehouse, Huron, Protiviti, Cornerstone Research, Analysis Group, Gartner, Dentsu, Johnson & Johnson, Pfizer, Unilever, Tapestry (Coach / Kate Spade), Universal Music Group, Salesforce, Workday, DraftKings_
 
 ## 🎯 Marketing / sales / consulting / BD internships — open now (2)
 
@@ -66,30 +66,30 @@ _Updated 2026-12-20 02:19 UTC · watching 79 sources · ⚠️ 19 failing: Accen
 | Firm | System | Status | Matches open |
 |---|---|---|---|
 | BCG | eightfold | ✅ | 0 |
-| Accenture | workday | ⚠️ failing (91 runs): HTTP 429: Workday is refusing requests from this server right now | 0 |
-| PwC | workday | ⚠️ failing (90 runs): HTTP 429: Workday is refusing requests from this server right now | 0 |
-| Booz Allen | workday | ⚠️ failing (90 runs): HTTP 429: Workday is refusing requests from this server right now | 0 |
-| Guidehouse | workday | ⚠️ failing (90 runs): HTTP 429: Workday is refusing requests from this server right now | 0 |
-| Huron | workday | ⚠️ failing (90 runs): HTTP 429: Workday is refusing requests from this server right now | 0 |
-| Protiviti | workday | ⚠️ failing (90 runs): HTTP 429: Workday is refusing requests from this server right now | 0 |
+| Accenture | workday | ⚠️ failing (92 runs): HTTP 429: Workday is refusing requests from this server right now | 0 |
+| PwC | workday | ⚠️ failing (91 runs): HTTP 429: Workday is refusing requests from this server right now | 0 |
+| Booz Allen | workday | ⚠️ failing (91 runs): HTTP 429: Workday is refusing requests from this server right now | 0 |
+| Guidehouse | workday | ⚠️ failing (91 runs): HTTP 429: Workday is refusing requests from this server right now | 0 |
+| Huron | workday | ⚠️ failing (91 runs): HTTP 429: Workday is refusing requests from this server right now | 0 |
+| Protiviti | workday | ⚠️ failing (91 runs): HTTP 429: Workday is refusing requests from this server right now | 0 |
 | Grant Thornton | oracle | ✅ | 0 |
-| Cornerstone Research | workday | ⚠️ failing (82 runs): HTTP 429: Workday is refusing requests from this server right now | 0 |
-| Analysis Group | icims | ⚠️ failing (13 runs): HTTPError: HTTP 504 | 0 |
-| Trinity Life Sciences | workday | ⚠️ failing (83 runs): HTTP 429: Workday is refusing requests from this server right now | 0 |
+| Cornerstone Research | workday | ⚠️ failing (83 runs): HTTP 429: Workday is refusing requests from this server right now | 0 |
+| Analysis Group | icims | ⚠️ failing (14 runs): HTTPError: HTTP 504 | 0 |
+| Trinity Life Sciences | workday | ✅ | 0 |
 | Clearview Healthcare Partners | greenhouse | ✅ | 0 |
 | L.E.K. Consulting | oleeo | ✅ | 0 |
 | Oliver Wyman / Marsh McLennan | phenom | ✅ | 0 |
 | Putnam / Inizio | greenhouse | ✅ | 0 |
-| Gartner | workday | ⚠️ failing (90 runs): HTTP 429: Workday is refusing requests from this server right now | 0 |
+| Gartner | workday | ⚠️ failing (91 runs): HTTP 429: Workday is refusing requests from this server right now | 0 |
 | WPP | greenhouse | ✅ | 0 |
-| Dentsu | workday | ⚠️ failing (85 runs): HTTP 429: Workday is refusing requests from this server right now | 0 |
+| Dentsu | workday | ⚠️ failing (86 runs): HTTP 429: Workday is refusing requests from this server right now | 0 |
 | VaynerMedia | greenhouse | ✅ | 0 |
 | R/GA | greenhouse | ✅ | 0 |
 | P&G | phenom | ✅ | 0 |
-| Johnson & Johnson | workday | ⚠️ failing (90 runs): HTTP 429: Workday is refusing requests from this server right now | 0 |
-| Pfizer | workday | ⚠️ failing (82 runs): HTTP 429: Workday is refusing requests from this server right now | 0 |
-| Unilever | workday | ⚠️ failing (90 runs): HTTP 429: Workday is refusing requests from this server right now | 0 |
-| Tapestry (Coach / Kate Spade) | workday | ⚠️ failing (84 runs): HTTP 429: Workday is refusing requests from this server right now | 9 |
+| Johnson & Johnson | workday | ⚠️ failing (91 runs): HTTP 429: Workday is refusing requests from this server right now | 0 |
+| Pfizer | workday | ⚠️ failing (83 runs): HTTP 429: Workday is refusing requests from this server right now | 0 |
+| Unilever | workday | ⚠️ failing (91 runs): HTTP 429: Workday is refusing requests from this server right now | 0 |
+| Tapestry (Coach / Kate Spade) | workday | ⚠️ failing (85 runs): HTTP 429: Workday is refusing requests from this server right now | 9 |
 | PVH (Calvin Klein / Tommy Hilfiger) | phenom | ✅ | 0 |
 | TJX | phenom | ✅ | 0 |
 | Boston Beer | oracle | ✅ | 0 |
@@ -101,15 +101,15 @@ _Updated 2026-12-20 02:19 UTC · watching 79 sources · ⚠️ 19 failing: Accen
 | SeatGeek | greenhouse | ✅ | 0 |
 | NBCUniversal | smartrecruiters | ✅ | 0 |
 | Warner Bros. Discovery | phenom | ✅ | 0 |
-| Universal Music Group | workday | ⚠️ failing (84 runs): HTTP 429: Workday is refusing requests from this server right now | 0 |
+| Universal Music Group | workday | ⚠️ failing (85 runs): HTTP 429: Workday is refusing requests from this server right now | 0 |
 | Spotify | lever | ✅ | 0 |
 | The New York Times | greenhouse | ✅ | 1 |
 | Hearst | greenhouse | ✅ | 0 |
 | iHeartMedia | smartrecruiters | ✅ | 0 |
-| Salesforce | workday | ⚠️ failing (91 runs): HTTP 429: Workday is refusing requests from this server right now | 1 |
+| Salesforce | workday | ⚠️ failing (92 runs): HTTP 429: Workday is refusing requests from this server right now | 1 |
 | Oracle | oracle | ✅ | 0 |
 | Adobe | phenom | ✅ | 0 |
-| Workday | workday | ⚠️ failing (90 runs): HTTP 429: Workday is refusing requests from this server right now | 0 |
+| Workday | workday | ⚠️ failing (91 runs): HTTP 429: Workday is refusing requests from this server right now | 0 |
 | ServiceNow | smartrecruiters | ✅ | 0 |
 | Amazon | amazon | ✅ | 0 |
 | HubSpot | greenhouse | ✅ | 0 |
@@ -118,7 +118,7 @@ _Updated 2026-12-20 02:19 UTC · watching 79 sources · ⚠️ 19 failing: Accen
 | Snowflake | ashby | ✅ | 0 |
 | Toast | greenhouse | ✅ | 0 |
 | Klaviyo | greenhouse | ✅ | 0 |
-| DraftKings | workday | ⚠️ failing (83 runs): HTTP 429: Workday is refusing requests from this server right now | 0 |
+| DraftKings | workday | ⚠️ failing (84 runs): HTTP 429: Workday is refusing requests from this server right now | 0 |
 | ZoomInfo | greenhouse | ✅ | 0 |
 | Squarespace | greenhouse | ✅ | 0 |
 | Yext | greenhouse | ✅ | 0 |
