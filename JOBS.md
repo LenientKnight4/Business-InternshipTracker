@@ -1,6 +1,6 @@
 # Business internship tracker (marketing / sales / consulting / BD)
 
-_Updated 2026-12-21 08:45 UTC · watching 79 sources · ⚠️ 54 failing: Accenture, PwC, Booz Allen, Guidehouse, Huron, Protiviti, Cornerstone Research, Analysis Group, Trinity Life Sciences, Gartner, Dentsu, Johnson & Johnson, Pfizer, Unilever, Tapestry (Coach / Kate Spade), Universal Music Group, Salesforce, Oracle, Adobe, Workday, ServiceNow, Amazon, HubSpot, Datadog, MongoDB, Snowflake, Toast, Klaviyo, DraftKings, ZoomInfo, Squarespace, Yext, Braze, Ramp, Pinterest, Duolingo, Stripe, Brex, Airbnb, Notion, Figma, Asana, Okta, Twilio, Block (Square / Cash App), Betterment, Carta, Chime, Robinhood, Coinbase, Plaid, Affirm, Taboola, The Trade Desk_
+_Updated 2026-12-21 18:51 UTC · watching 79 sources · ⚠️ 19 failing: Accenture, PwC, Booz Allen, Guidehouse, Huron, Protiviti, Cornerstone Research, Analysis Group, Trinity Life Sciences, Gartner, Dentsu, Johnson & Johnson, Pfizer, Unilever, Tapestry (Coach / Kate Spade), Universal Music Group, Salesforce, Workday, DraftKings_
 
 ## 🎯 Marketing / sales / consulting / BD internships — open now (2)
 
@@ -16,11 +16,12 @@ _Updated 2026-12-21 08:45 UTC · watching 79 sources · ⚠️ 54 failing: Accen
 | 2026-11-13 | Tapestry (Coach / Kate Spade) | [Summer eCommerce & Digital Internship](https://tapestry.wd108.myworkdayjobs.com/Tapestry_Careers/job/New-York-New-York-USA-Corporate-Headquarters/Summer-eCommerce---Digital-Internship_JR20960) | New York, New York, USA (Corporate Headquarters) | no class year listed; check eligibility |
 | 2026-11-13 | Tapestry (Coach / Kate Spade) | [Summer Wholesale & Merchandising Internship](https://tapestry.wd108.myworkdayjobs.com/Tapestry_Careers/job/New-York-New-York-USA-Corporate-Headquarters/Summer-Wholesale---Merchandising-Internship_JR20971) | New York, New York, USA (Corporate Headquarters) | no class year listed; check eligibility |
 
-<details><summary><b>Lower priority (tech, finance, ops, events) — open now (23)</b></summary>
+<details><summary><b>Lower priority (tech, finance, ops, events) — open now (24)</b></summary>
 
 
 | Found | Firm | Role | Location | Who can apply |
 |---|---|---|---|---|
+| 2026-12-21 | The New York Times | [Program Operations Intern, Global Security](https://job-boards.greenhouse.io/thenewyorktimes/jobs/4766224005) | New York, NY | no class year listed; check eligibility |
 | 2026-12-18 | Braze | [Application Security Intern](https://job-boards.greenhouse.io/braze/jobs/8494675) | New York City | no class year listed; check eligibility |
 | 2026-12-17 | The New York Times | [Cybersecurity Intern](https://job-boards.greenhouse.io/thenewyorktimes/jobs/4765079005) | New York, NY | no class year listed; check eligibility |
 | 2026-11-25 | Coinbase | [Security Engineer Intern](https://www.coinbase.com/careers/positions/8415869?gh_jid=8415869) | Hybrid - New York, NY | no class year listed; check eligibility |
@@ -64,30 +65,30 @@ _Updated 2026-12-21 08:45 UTC · watching 79 sources · ⚠️ 54 failing: Accen
 | Firm | System | Status | Matches open |
 |---|---|---|---|
 | BCG | eightfold | ✅ | 0 |
-| Accenture | workday | ⚠️ failing (97 runs): didn't finish within 11 minutes | 0 |
-| PwC | workday | ⚠️ failing (96 runs): didn't finish within 11 minutes | 0 |
-| Booz Allen | workday | ⚠️ failing (96 runs): didn't finish within 11 minutes | 0 |
-| Guidehouse | workday | ⚠️ failing (96 runs): didn't finish within 11 minutes | 0 |
-| Huron | workday | ⚠️ failing (96 runs): didn't finish within 11 minutes | 0 |
-| Protiviti | workday | ⚠️ failing (96 runs): didn't finish within 11 minutes | 0 |
+| Accenture | workday | ⚠️ failing (98 runs): HTTP 429: Workday is refusing requests from this server right now | 0 |
+| PwC | workday | ⚠️ failing (97 runs): HTTP 429: Workday is refusing requests from this server right now | 0 |
+| Booz Allen | workday | ⚠️ failing (97 runs): HTTP 429: Workday is refusing requests from this server right now | 0 |
+| Guidehouse | workday | ⚠️ failing (97 runs): HTTP 429: Workday is refusing requests from this server right now | 0 |
+| Huron | workday | ⚠️ failing (97 runs): HTTP 429: Workday is refusing requests from this server right now | 0 |
+| Protiviti | workday | ⚠️ failing (97 runs): HTTP 429: Workday is refusing requests from this server right now | 0 |
 | Grant Thornton | oracle | ✅ | 0 |
-| Cornerstone Research | workday | ⚠️ failing (88 runs): didn't finish within 11 minutes | 0 |
-| Analysis Group | icims | ⚠️ failing (19 runs): ConnectionError: HTTPSConnectionPool(host='professionalcareers-analysisgroup.ici | 0 |
-| Trinity Life Sciences | workday | ⚠️ failing (5 runs): didn't finish within 11 minutes | 0 |
+| Cornerstone Research | workday | ⚠️ failing (89 runs): HTTP 429: Workday is refusing requests from this server right now | 0 |
+| Analysis Group | icims | ⚠️ failing (20 runs): ConnectionError: HTTPSConnectionPool(host='professionalcareers-analysisgroup.ici | 0 |
+| Trinity Life Sciences | workday | ⚠️ failing (6 runs): HTTP 429: Workday is refusing requests from this server right now | 0 |
 | Clearview Healthcare Partners | greenhouse | ✅ | 0 |
 | L.E.K. Consulting | oleeo | ✅ | 0 |
 | Oliver Wyman / Marsh McLennan | phenom | ✅ | 0 |
 | Putnam / Inizio | greenhouse | ✅ | 0 |
-| Gartner | workday | ⚠️ failing (96 runs): didn't finish within 11 minutes | 0 |
+| Gartner | workday | ⚠️ failing (97 runs): HTTP 429: Workday is refusing requests from this server right now | 0 |
 | WPP | greenhouse | ✅ | 0 |
-| Dentsu | workday | ⚠️ failing (91 runs): didn't finish within 11 minutes | 0 |
+| Dentsu | workday | ⚠️ failing (92 runs): HTTP 429: Workday is refusing requests from this server right now | 0 |
 | VaynerMedia | greenhouse | ✅ | 0 |
 | R/GA | greenhouse | ✅ | 0 |
 | P&G | phenom | ✅ | 0 |
-| Johnson & Johnson | workday | ⚠️ failing (96 runs): didn't finish within 11 minutes | 0 |
-| Pfizer | workday | ⚠️ failing (88 runs): didn't finish within 11 minutes | 0 |
-| Unilever | workday | ⚠️ failing (96 runs): didn't finish within 11 minutes | 0 |
-| Tapestry (Coach / Kate Spade) | workday | ⚠️ failing (90 runs): didn't finish within 11 minutes | 9 |
+| Johnson & Johnson | workday | ⚠️ failing (97 runs): HTTP 429: Workday is refusing requests from this server right now | 0 |
+| Pfizer | workday | ⚠️ failing (89 runs): HTTP 429: Workday is refusing requests from this server right now | 0 |
+| Unilever | workday | ⚠️ failing (97 runs): HTTP 429: Workday is refusing requests from this server right now | 0 |
+| Tapestry (Coach / Kate Spade) | workday | ⚠️ failing (91 runs): HTTP 429: Workday is refusing requests from this server right now | 9 |
 | PVH (Calvin Klein / Tommy Hilfiger) | phenom | ✅ | 0 |
 | TJX | phenom | ✅ | 0 |
 | Boston Beer | oracle | ✅ | 0 |
@@ -99,49 +100,49 @@ _Updated 2026-12-21 08:45 UTC · watching 79 sources · ⚠️ 54 failing: Accen
 | SeatGeek | greenhouse | ✅ | 0 |
 | NBCUniversal | smartrecruiters | ✅ | 0 |
 | Warner Bros. Discovery | phenom | ✅ | 0 |
-| Universal Music Group | workday | ⚠️ failing (90 runs): didn't finish within 11 minutes | 0 |
+| Universal Music Group | workday | ⚠️ failing (91 runs): HTTP 429: Workday is refusing requests from this server right now | 0 |
 | Spotify | lever | ✅ | 0 |
-| The New York Times | greenhouse | ✅ | 1 |
+| The New York Times | greenhouse | ✅ | 2 |
 | Hearst | greenhouse | ✅ | 0 |
 | iHeartMedia | smartrecruiters | ✅ | 0 |
-| Salesforce | workday | ⚠️ failing (97 runs): didn't finish within 11 minutes | 1 |
-| Oracle | oracle | ⚠️ failing (1 runs): didn't finish within 11 minutes | 0 |
-| Adobe | phenom | ⚠️ failing (1 runs): didn't finish within 11 minutes | 0 |
-| Workday | workday | ⚠️ failing (96 runs): didn't finish within 11 minutes | 0 |
-| ServiceNow | smartrecruiters | ⚠️ failing (1 runs): didn't finish within 11 minutes | 0 |
-| Amazon | amazon | ⚠️ failing (1 runs): didn't finish within 11 minutes | 0 |
-| HubSpot | greenhouse | ⚠️ failing (1 runs): didn't finish within 11 minutes | 0 |
-| Datadog | greenhouse | ⚠️ failing (1 runs): didn't finish within 11 minutes | 0 |
-| MongoDB | greenhouse | ⚠️ failing (1 runs): didn't finish within 11 minutes | 0 |
-| Snowflake | ashby | ⚠️ failing (1 runs): didn't finish within 11 minutes | 0 |
-| Toast | greenhouse | ⚠️ failing (1 runs): didn't finish within 11 minutes | 0 |
-| Klaviyo | greenhouse | ⚠️ failing (1 runs): didn't finish within 11 minutes | 0 |
-| DraftKings | workday | ⚠️ failing (89 runs): didn't finish within 11 minutes | 0 |
-| ZoomInfo | greenhouse | ⚠️ failing (1 runs): didn't finish within 11 minutes | 0 |
-| Squarespace | greenhouse | ⚠️ failing (1 runs): didn't finish within 11 minutes | 0 |
-| Yext | greenhouse | ⚠️ failing (1 runs): didn't finish within 11 minutes | 0 |
-| Braze | greenhouse | ⚠️ failing (1 runs): didn't finish within 11 minutes | 2 |
-| Ramp | ashby | ⚠️ failing (1 runs): didn't finish within 11 minutes | 1 |
-| Pinterest | greenhouse | ⚠️ failing (1 runs): didn't finish within 11 minutes | 1 |
-| Duolingo | greenhouse | ⚠️ failing (1 runs): didn't finish within 11 minutes | 0 |
-| Stripe | greenhouse | ⚠️ failing (1 runs): didn't finish within 11 minutes | 0 |
-| Brex | greenhouse | ⚠️ failing (1 runs): didn't finish within 11 minutes | 0 |
-| Airbnb | greenhouse | ⚠️ failing (1 runs): didn't finish within 11 minutes | 0 |
-| Notion | ashby | ⚠️ failing (1 runs): didn't finish within 11 minutes | 0 |
-| Figma | greenhouse | ⚠️ failing (1 runs): didn't finish within 11 minutes | 0 |
-| Asana | greenhouse | ⚠️ failing (1 runs): didn't finish within 11 minutes | 0 |
-| Okta | greenhouse | ⚠️ failing (1 runs): didn't finish within 11 minutes | 0 |
-| Twilio | greenhouse | ⚠️ failing (1 runs): didn't finish within 11 minutes | 0 |
-| Block (Square / Cash App) | greenhouse | ⚠️ failing (1 runs): didn't finish within 11 minutes | 0 |
-| Betterment | greenhouse | ⚠️ failing (1 runs): didn't finish within 11 minutes | 0 |
-| Carta | greenhouse | ⚠️ failing (1 runs): didn't finish within 11 minutes | 0 |
-| Chime | greenhouse | ⚠️ failing (1 runs): didn't finish within 11 minutes | 0 |
-| Robinhood | greenhouse | ⚠️ failing (1 runs): didn't finish within 11 minutes | 0 |
-| Coinbase | greenhouse | ⚠️ failing (1 runs): didn't finish within 11 minutes | 12 |
-| Plaid | ashby | ⚠️ failing (1 runs): didn't finish within 11 minutes | 0 |
-| Affirm | greenhouse | ⚠️ failing (1 runs): didn't finish within 11 minutes | 0 |
-| Taboola | greenhouse | ⚠️ failing (1 runs): didn't finish within 11 minutes | 0 |
-| The Trade Desk | greenhouse | ⚠️ failing (1 runs): didn't finish within 11 minutes | 0 |
+| Salesforce | workday | ⚠️ failing (98 runs): HTTP 429: Workday is refusing requests from this server right now | 1 |
+| Oracle | oracle | ✅ | 0 |
+| Adobe | phenom | ✅ | 0 |
+| Workday | workday | ⚠️ failing (97 runs): HTTP 429: Workday is refusing requests from this server right now | 0 |
+| ServiceNow | smartrecruiters | ✅ | 0 |
+| Amazon | amazon | ✅ | 0 |
+| HubSpot | greenhouse | ✅ | 0 |
+| Datadog | greenhouse | ✅ | 0 |
+| MongoDB | greenhouse | ✅ | 0 |
+| Snowflake | ashby | ✅ | 0 |
+| Toast | greenhouse | ✅ | 0 |
+| Klaviyo | greenhouse | ✅ | 0 |
+| DraftKings | workday | ⚠️ failing (90 runs): HTTP 429: Workday is refusing requests from this server right now | 0 |
+| ZoomInfo | greenhouse | ✅ | 0 |
+| Squarespace | greenhouse | ✅ | 0 |
+| Yext | greenhouse | ✅ | 0 |
+| Braze | greenhouse | ✅ | 2 |
+| Ramp | ashby | ✅ | 1 |
+| Pinterest | greenhouse | ✅ | 1 |
+| Duolingo | greenhouse | ✅ | 0 |
+| Stripe | greenhouse | ✅ | 0 |
+| Brex | greenhouse | ✅ | 0 |
+| Airbnb | greenhouse | ✅ | 0 |
+| Notion | ashby | ✅ | 0 |
+| Figma | greenhouse | ✅ | 0 |
+| Asana | greenhouse | ✅ | 0 |
+| Okta | greenhouse | ✅ | 0 |
+| Twilio | greenhouse | ✅ | 0 |
+| Block (Square / Cash App) | greenhouse | ✅ | 0 |
+| Betterment | greenhouse | ✅ | 0 |
+| Carta | greenhouse | ✅ | 0 |
+| Chime | greenhouse | ✅ | 0 |
+| Robinhood | greenhouse | ✅ | 0 |
+| Coinbase | greenhouse | ✅ | 12 |
+| Plaid | ashby | ✅ | 0 |
+| Affirm | greenhouse | ✅ | 0 |
+| Taboola | greenhouse | ✅ | 0 |
+| The Trade Desk | greenhouse | ✅ | 0 |
 
 ## Check by hand (no public feed)
 

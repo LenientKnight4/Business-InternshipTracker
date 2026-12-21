@@ -180,11 +180,6 @@
    "source": "Pinterest",
    "why": "summer 2027, no sign sophomores can apply"
   },
-  "gh:robinhood:8142961": {
-   "ok": false,
-   "source": "Robinhood",
-   "why": "for class of 2027/2028"
-  },
   "gh:robinhood:8193710": {
    "ok": false,
    "source": "Robinhood",
@@ -250,12 +245,12 @@
    "source": "Robinhood",
    "why": "for class of 2027/2028"
   },
-  "gh:stripe:8194291": {
-   "ok": false,
-   "source": "Stripe",
-   "why": "for class of 2027/2028"
-  },
   "gh:thenewyorktimes:4765079005": {
+   "ok": true,
+   "source": "The New York Times",
+   "why": "no class year listed; check eligibility"
+  },
+  "gh:thenewyorktimes:4766224005": {
    "ok": true,
    "source": "The New York Times",
    "why": "no class year listed; check eligibility"
@@ -1602,6 +1597,19 @@
    "title": "Cybersecurity Intern",
    "url": "https://job-boards.greenhouse.io/thenewyorktimes/jobs/4765079005"
   },
+  "gh:thenewyorktimes:4766224005": {
+   "closed": null,
+   "firm": "The New York Times",
+   "fit": "no class year listed; check eligibility",
+   "found": "2026-12-21T18:51:22+00:00",
+   "location": "New York, NY",
+   "open": true,
+   "posted": "2026-12-21",
+   "priority": "low",
+   "source": "The New York Times",
+   "title": "Program Operations Intern, Global Security",
+   "url": "https://job-boards.greenhouse.io/thenewyorktimes/jobs/4766224005"
+  },
   "oracle:hcrb.fa.us2.oraclecloud.com:17397": {
    "closed": "2026-11-09T18:41:38+00:00",
    "firm": "Boston Beer",
@@ -1841,44 +1849,44 @@
  "sources": {
   "Accenture": {
    "alerted": true,
-   "error": "didn't finish within 11 minutes",
-   "failures": 97,
+   "error": "HTTP 429: Workday is refusing requests from this server right now",
+   "failures": 98,
    "seeded": true
   },
   "Adobe": {
    "alerted": false,
-   "error": "didn't finish within 11 minutes",
-   "failures": 1,
+   "error": "",
+   "failures": 0,
    "seeded": true
   },
   "Affirm": {
    "alerted": false,
-   "error": "didn't finish within 11 minutes",
-   "failures": 1,
+   "error": "",
+   "failures": 0,
    "seeded": true
   },
   "Airbnb": {
    "alerted": false,
-   "error": "didn't finish within 11 minutes",
-   "failures": 1,
+   "error": "",
+   "failures": 0,
    "seeded": true
   },
   "Amazon": {
    "alerted": false,
-   "error": "didn't finish within 11 minutes",
-   "failures": 1,
+   "error": "",
+   "failures": 0,
    "seeded": true
   },
   "Analysis Group": {
    "alerted": true,
    "error": "ConnectionError: HTTPSConnectionPool(host='professionalcareers-analysisgroup.icims.com', port=443): Max retries exceeded with url: /jobs/search?ss=1&in_iframe=1&pr=0 (Caused by NameResolutionError(\"HT",
-   "failures": 19,
+   "failures": 20,
    "seeded": true
   },
   "Asana": {
    "alerted": false,
-   "error": "didn't finish within 11 minutes",
-   "failures": 1,
+   "error": "",
+   "failures": 0,
    "seeded": true
   },
   "Away": {
@@ -1895,20 +1903,20 @@
   },
   "Betterment": {
    "alerted": false,
-   "error": "didn't finish within 11 minutes",
-   "failures": 1,
+   "error": "",
+   "failures": 0,
    "seeded": true
   },
   "Block (Square / Cash App)": {
    "alerted": false,
-   "error": "didn't finish within 11 minutes",
-   "failures": 1,
+   "error": "",
+   "failures": 0,
    "seeded": true
   },
   "Booz Allen": {
    "alerted": true,
-   "error": "didn't finish within 11 minutes",
-   "failures": 96,
+   "error": "HTTP 429: Workday is refusing requests from this server right now",
+   "failures": 97,
    "seeded": true
   },
   "Boston Beer": {
@@ -1919,26 +1927,26 @@
   },
   "Braze": {
    "alerted": false,
-   "error": "didn't finish within 11 minutes",
-   "failures": 1,
+   "error": "",
+   "failures": 0,
    "seeded": true
   },
   "Brex": {
    "alerted": false,
-   "error": "didn't finish within 11 minutes",
-   "failures": 1,
+   "error": "",
+   "failures": 0,
    "seeded": true
   },
   "Carta": {
    "alerted": false,
-   "error": "didn't finish within 11 minutes",
-   "failures": 1,
+   "error": "",
+   "failures": 0,
    "seeded": true
   },
   "Chime": {
    "alerted": false,
-   "error": "didn't finish within 11 minutes",
-   "failures": 1,
+   "error": "",
+   "failures": 0,
    "seeded": true
   },
   "Clearview Healthcare Partners": {
@@ -1949,50 +1957,50 @@
   },
   "Coinbase": {
    "alerted": false,
-   "error": "didn't finish within 11 minutes",
-   "failures": 1,
+   "error": "",
+   "failures": 0,
    "seeded": true
   },
   "Cornerstone Research": {
    "alerted": true,
-   "error": "didn't finish within 11 minutes",
-   "failures": 88,
+   "error": "HTTP 429: Workday is refusing requests from this server right now",
+   "failures": 89,
    "seeded": true
   },
   "Datadog": {
    "alerted": false,
-   "error": "didn't finish within 11 minutes",
-   "failures": 1,
+   "error": "",
+   "failures": 0,
    "seeded": true
   },
   "Dentsu": {
    "alerted": true,
-   "error": "didn't finish within 11 minutes",
-   "failures": 91,
+   "error": "HTTP 429: Workday is refusing requests from this server right now",
+   "failures": 92,
    "seeded": true
   },
   "DraftKings": {
    "alerted": true,
-   "error": "didn't finish within 11 minutes",
-   "failures": 89,
+   "error": "HTTP 429: Workday is refusing requests from this server right now",
+   "failures": 90,
    "seeded": true
   },
   "Duolingo": {
    "alerted": false,
-   "error": "didn't finish within 11 minutes",
-   "failures": 1,
+   "error": "",
+   "failures": 0,
    "seeded": true
   },
   "Figma": {
    "alerted": false,
-   "error": "didn't finish within 11 minutes",
-   "failures": 1,
+   "error": "",
+   "failures": 0,
    "seeded": true
   },
   "Gartner": {
    "alerted": true,
-   "error": "didn't finish within 11 minutes",
-   "failures": 96,
+   "error": "HTTP 429: Workday is refusing requests from this server right now",
+   "failures": 97,
    "seeded": true
   },
   "Glossier": {
@@ -2009,8 +2017,8 @@
   },
   "Guidehouse": {
    "alerted": true,
-   "error": "didn't finish within 11 minutes",
-   "failures": 96,
+   "error": "HTTP 429: Workday is refusing requests from this server right now",
+   "failures": 97,
    "seeded": true
   },
   "Hasbro": {
@@ -2027,26 +2035,26 @@
   },
   "HubSpot": {
    "alerted": false,
-   "error": "didn't finish within 11 minutes",
-   "failures": 1,
+   "error": "",
+   "failures": 0,
    "seeded": true
   },
   "Huron": {
    "alerted": true,
-   "error": "didn't finish within 11 minutes",
-   "failures": 96,
+   "error": "HTTP 429: Workday is refusing requests from this server right now",
+   "failures": 97,
    "seeded": true
   },
   "Johnson & Johnson": {
    "alerted": true,
-   "error": "didn't finish within 11 minutes",
-   "failures": 96,
+   "error": "HTTP 429: Workday is refusing requests from this server right now",
+   "failures": 97,
    "seeded": true
   },
   "Klaviyo": {
    "alerted": false,
-   "error": "didn't finish within 11 minutes",
-   "failures": 1,
+   "error": "",
+   "failures": 0,
    "seeded": true
   },
   "L.E.K. Consulting": {
@@ -2057,8 +2065,8 @@
   },
   "MongoDB": {
    "alerted": false,
-   "error": "didn't finish within 11 minutes",
-   "failures": 1,
+   "error": "",
+   "failures": 0,
    "seeded": true
   },
   "NBCUniversal": {
@@ -2069,14 +2077,14 @@
   },
   "Notion": {
    "alerted": false,
-   "error": "didn't finish within 11 minutes",
-   "failures": 1,
+   "error": "",
+   "failures": 0,
    "seeded": true
   },
   "Okta": {
    "alerted": false,
-   "error": "didn't finish within 11 minutes",
-   "failures": 1,
+   "error": "",
+   "failures": 0,
    "seeded": true
   },
   "Oliver Wyman / Marsh McLennan": {
@@ -2087,8 +2095,8 @@
   },
   "Oracle": {
    "alerted": false,
-   "error": "didn't finish within 11 minutes",
-   "failures": 1,
+   "error": "",
+   "failures": 0,
    "seeded": true
   },
   "P&G": {
@@ -2111,26 +2119,26 @@
   },
   "Pfizer": {
    "alerted": true,
-   "error": "didn't finish within 11 minutes",
-   "failures": 88,
+   "error": "HTTP 429: Workday is refusing requests from this server right now",
+   "failures": 89,
    "seeded": true
   },
   "Pinterest": {
    "alerted": false,
-   "error": "didn't finish within 11 minutes",
-   "failures": 1,
+   "error": "",
+   "failures": 0,
    "seeded": true
   },
   "Plaid": {
    "alerted": false,
-   "error": "didn't finish within 11 minutes",
-   "failures": 1,
+   "error": "",
+   "failures": 0,
    "seeded": true
   },
   "Protiviti": {
    "alerted": true,
-   "error": "didn't finish within 11 minutes",
-   "failures": 96,
+   "error": "HTTP 429: Workday is refusing requests from this server right now",
+   "failures": 97,
    "seeded": true
   },
   "Putnam / Inizio": {
@@ -2141,8 +2149,8 @@
   },
   "PwC": {
    "alerted": true,
-   "error": "didn't finish within 11 minutes",
-   "failures": 96,
+   "error": "HTTP 429: Workday is refusing requests from this server right now",
+   "failures": 97,
    "seeded": true
   },
   "R/GA": {
@@ -2153,8 +2161,8 @@
   },
   "Ramp": {
    "alerted": false,
-   "error": "didn't finish within 11 minutes",
-   "failures": 1,
+   "error": "",
+   "failures": 0,
    "seeded": true
   },
   "Rent the Runway": {
@@ -2165,14 +2173,14 @@
   },
   "Robinhood": {
    "alerted": false,
-   "error": "didn't finish within 11 minutes",
-   "failures": 1,
+   "error": "",
+   "failures": 0,
    "seeded": true
   },
   "Salesforce": {
    "alerted": true,
-   "error": "didn't finish within 11 minutes",
-   "failures": 97,
+   "error": "HTTP 429: Workday is refusing requests from this server right now",
+   "failures": 98,
    "seeded": true
   },
   "SeatGeek": {
@@ -2183,14 +2191,14 @@
   },
   "ServiceNow": {
    "alerted": false,
-   "error": "didn't finish within 11 minutes",
-   "failures": 1,
+   "error": "",
+   "failures": 0,
    "seeded": true
   },
   "Snowflake": {
    "alerted": false,
-   "error": "didn't finish within 11 minutes",
-   "failures": 1,
+   "error": "",
+   "failures": 0,
    "seeded": true
   },
   "Spotify": {
@@ -2201,14 +2209,14 @@
   },
   "Squarespace": {
    "alerted": false,
-   "error": "didn't finish within 11 minutes",
-   "failures": 1,
+   "error": "",
+   "failures": 0,
    "seeded": true
   },
   "Stripe": {
    "alerted": false,
-   "error": "didn't finish within 11 minutes",
-   "failures": 1,
+   "error": "",
+   "failures": 0,
    "seeded": true
   },
   "TJX": {
@@ -2219,14 +2227,14 @@
   },
   "Taboola": {
    "alerted": false,
-   "error": "didn't finish within 11 minutes",
-   "failures": 1,
+   "error": "",
+   "failures": 0,
    "seeded": true
   },
   "Tapestry (Coach / Kate Spade)": {
    "alerted": true,
-   "error": "didn't finish within 11 minutes",
-   "failures": 90,
+   "error": "HTTP 429: Workday is refusing requests from this server right now",
+   "failures": 91,
    "seeded": true
   },
   "The New York Times": {
@@ -2237,38 +2245,38 @@
   },
   "The Trade Desk": {
    "alerted": false,
-   "error": "didn't finish within 11 minutes",
-   "failures": 1,
+   "error": "",
+   "failures": 0,
    "seeded": true
   },
   "Toast": {
    "alerted": false,
-   "error": "didn't finish within 11 minutes",
-   "failures": 1,
+   "error": "",
+   "failures": 0,
    "seeded": true
   },
   "Trinity Life Sciences": {
    "alerted": true,
-   "error": "didn't finish within 11 minutes",
-   "failures": 5,
+   "error": "HTTP 429: Workday is refusing requests from this server right now",
+   "failures": 6,
    "seeded": true
   },
   "Twilio": {
    "alerted": false,
-   "error": "didn't finish within 11 minutes",
-   "failures": 1,
+   "error": "",
+   "failures": 0,
    "seeded": true
   },
   "Unilever": {
    "alerted": true,
-   "error": "didn't finish within 11 minutes",
-   "failures": 96,
+   "error": "HTTP 429: Workday is refusing requests from this server right now",
+   "failures": 97,
    "seeded": true
   },
   "Universal Music Group": {
    "alerted": true,
-   "error": "didn't finish within 11 minutes",
-   "failures": 90,
+   "error": "HTTP 429: Workday is refusing requests from this server right now",
+   "failures": 91,
    "seeded": true
   },
   "VaynerMedia": {
@@ -2291,20 +2299,20 @@
   },
   "Workday": {
    "alerted": true,
-   "error": "didn't finish within 11 minutes",
-   "failures": 96,
+   "error": "HTTP 429: Workday is refusing requests from this server right now",
+   "failures": 97,
    "seeded": true
   },
   "Yext": {
    "alerted": false,
-   "error": "didn't finish within 11 minutes",
-   "failures": 1,
+   "error": "",
+   "failures": 0,
    "seeded": true
   },
   "ZoomInfo": {
    "alerted": false,
-   "error": "didn't finish within 11 minutes",
-   "failures": 1,
+   "error": "",
+   "failures": 0,
    "seeded": true
   },
   "iHeartMedia": {
@@ -2316,7 +2324,7 @@
  },
  "week": {
   "high": 0,
-  "low": 0,
+  "low": 1,
   "medium": 0
  }
 }
