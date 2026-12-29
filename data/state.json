@@ -105,16 +105,6 @@
    "source": "Coinbase",
    "why": "no class year listed; check eligibility"
   },
-  "gh:coinbase:8175569": {
-   "ok": true,
-   "source": "Coinbase",
-   "why": "no class year listed; check eligibility"
-  },
-  "gh:coinbase:8187551": {
-   "ok": false,
-   "source": "Coinbase",
-   "why": "for class of 2027"
-  },
   "gh:coinbase:8221241": {
    "ok": true,
    "source": "Coinbase",
@@ -1096,12 +1086,12 @@
    "url": "https://www.coinbase.com/careers/positions/8175556?gh_jid=8175556"
   },
   "gh:coinbase:8175569": {
-   "closed": null,
+   "closed": "2026-12-29T03:37:01+00:00",
    "firm": "Coinbase",
    "fit": "no class year listed; check eligibility",
    "found": "2026-11-08T09:26:28+00:00",
    "location": "Hybrid - New York, NY",
-   "open": true,
+   "open": false,
    "posted": "2026-09-08",
    "priority": "low",
    "source": "Coinbase",
@@ -1855,7 +1845,7 @@
   "Accenture": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 126,
+   "failures": 127,
    "seeded": true
   },
   "Adobe": {
@@ -1885,7 +1875,7 @@
   "Analysis Group": {
    "alerted": true,
    "error": "ConnectionError: HTTPSConnectionPool(host='professionalcareers-analysisgroup.icims.com', port=443): Max retries exceeded with url: /jobs/search?ss=1&in_iframe=1&pr=0 (Caused by NameResolutionError(\"HT",
-   "failures": 48,
+   "failures": 49,
    "seeded": true
   },
   "Asana": {
@@ -1921,7 +1911,7 @@
   "Booz Allen": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 125,
+   "failures": 126,
    "seeded": true
   },
   "Boston Beer": {
@@ -1969,7 +1959,7 @@
   "Cornerstone Research": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 117,
+   "failures": 118,
    "seeded": true
   },
   "Datadog": {
@@ -1981,13 +1971,13 @@
   "Dentsu": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 120,
+   "failures": 121,
    "seeded": true
   },
   "DraftKings": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 118,
+   "failures": 119,
    "seeded": true
   },
   "Duolingo": {
@@ -2005,7 +1995,7 @@
   "Gartner": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 125,
+   "failures": 126,
    "seeded": true
   },
   "Glossier": {
@@ -2023,7 +2013,7 @@
   "Guidehouse": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 125,
+   "failures": 126,
    "seeded": true
   },
   "Hasbro": {
@@ -2047,13 +2037,13 @@
   "Huron": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 125,
+   "failures": 126,
    "seeded": true
   },
   "Johnson & Johnson": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 125,
+   "failures": 126,
    "seeded": true
   },
   "Klaviyo": {
@@ -2125,7 +2115,7 @@
   "Pfizer": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 117,
+   "failures": 118,
    "seeded": true
   },
   "Pinterest": {
@@ -2143,7 +2133,7 @@
   "Protiviti": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 125,
+   "failures": 126,
    "seeded": true
   },
   "Putnam / Inizio": {
@@ -2155,7 +2145,7 @@
   "PwC": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 125,
+   "failures": 126,
    "seeded": true
   },
   "R/GA": {
@@ -2185,7 +2175,7 @@
   "Salesforce": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 126,
+   "failures": 127,
    "seeded": true
   },
   "SeatGeek": {
@@ -2239,7 +2229,7 @@
   "Tapestry (Coach / Kate Spade)": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 119,
+   "failures": 120,
    "seeded": true
   },
   "The New York Times": {
@@ -2263,7 +2253,7 @@
   "Trinity Life Sciences": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 34,
+   "failures": 35,
    "seeded": true
   },
   "Twilio": {
@@ -2275,13 +2265,13 @@
   "Unilever": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 125,
+   "failures": 126,
    "seeded": true
   },
   "Universal Music Group": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 119,
+   "failures": 120,
    "seeded": true
   },
   "VaynerMedia": {
@@ -2305,7 +2295,7 @@
   "Workday": {
    "alerted": true,
    "error": "HTTP 429: Workday is refusing requests from this server right now",
-   "failures": 125,
+   "failures": 126,
    "seeded": true
   },
   "Yext": {
